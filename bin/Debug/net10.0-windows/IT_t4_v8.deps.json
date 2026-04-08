@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "IT_t4_v8/1.0.0": {
+        "runtime": {
+          "IT_t4_v8.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IT_t4_v8/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
